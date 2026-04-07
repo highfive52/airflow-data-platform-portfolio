@@ -1,0 +1,6 @@
+# /opt/airflow/dags/.airflowignore
+
+.venv/
+.vscode/
+*.pyc
+__pycache__/

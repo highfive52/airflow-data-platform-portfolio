@@ -1,0 +1,30 @@
+name: Python Lint
+
+# Run on push to the dev branch
+on:
+  push:
+    branches:
+      - dev
+  pull_request:
+    branches:
+      - dev
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.13.12' # '3.11'  # or your project version
+
+    - name: Install Black
+      run: pip install black==26.1.0
+
+    - name: Run Black
+      run: |
+        black --check .  # --check verifies formatting without changing files

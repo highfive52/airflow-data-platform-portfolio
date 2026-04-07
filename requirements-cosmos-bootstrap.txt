@@ -1,0 +1,13 @@
+# Install this file only after requirements-windows-local.txt.
+# Use: python -m pip install --no-deps -r requirements-cosmos-bootstrap.txt
+# This installs Cosmos itself plus the lightweight packages needed for import
+# resolution, while deliberately skipping the OpenLineage dependency chain.
+astronomer-cosmos==1.13.0
+aenum==3.1.17
+attrs==26.1.0
+deprecation==2.1.0
+Jinja2==3.1.6
+msgpack==1.1.2
+packaging==26.0
+pydantic==2.12.5
+virtualenv==21.2.0
